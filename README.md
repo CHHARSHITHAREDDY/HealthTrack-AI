@@ -25,11 +25,14 @@ ml/
 │   │   ├── predictor.py     # Model loader, TF-IDF signal checks, confidence ranking
 │   │   └── schemas.py       # Pydantic validation & response contracts
 │   ├── ml/
-│   │   ├── dataset.py       # Deterministic 10-condition mock symptom dataset generator
-│   │   ├── train.py         # 5-fold CV, model comparison, artifact & metrics export
+│   │   ├── dataset.py       # Deterministic 10-condition mock dataset & deduplication
+│   │   ├── preprocessing.py # Shared clean_symptoms() used by training & inference
+│   │   ├── train.py         # 5-fold CV, 3-model comparison, artifact & metrics export
 │   │   ├── data/            # Generated mock_symptoms_dataset.csv
 │   │   └── artifacts/       # Serialized model.joblib, metrics.json, symptom_catalog.json
 │   └── tests/               # Pytest unit & API integration tests
+├── notebooks/
+│   └── model_training.ipynb # Step-by-step ML training & evaluation walkthrough
 ├── frontend/
 │   ├── src/
 │   │   ├── components/      # Header, SymptomInputForm, ResultsDisplay, SavedAssessments
@@ -41,7 +44,7 @@ ml/
 ### Key Technical Decisions
 
 1. **FastAPI + scikit-learn Backend & React + TypeScript Frontend:** Separating the ML inference API from the React SPA keeps model training, validation, and UI presentation cleanly decoupled while allowing FastAPI to serve the compiled `frontend/dist` bundle in production from a single server process.
-2. **TF-IDF (Unigrams + Bigrams) + Logistic Regression:** Multi-word symptom phrases like `"sore throat"` and `"painful urination"` carry distinct clinical meaning compared to isolated words. Using `ngram_range=(1, 2)` preserves bigrams while `LogisticRegression` outputs well-calibrated softmax probabilities (`predict_proba`) across all 10 conditions.
+2. **TF-IDF (Unigrams + Bigrams) + Logistic Regression (with Shared Preprocessing):** Both training and live prediction call the same `clean_symptoms()` function (`backend/ml/preprocessing.py`) to prevent training/serving skew (lowercasing, whitespace collapsing, comma/newline splitting, standalone modifier removal, and deduplication). Multi-word symptom phrases like `"sore throat"` and `"painful urination"` are preserved via `ngram_range=(1, 2)` while `LogisticRegression` outputs smooth softmax probabilities across all 10 conditions.
 3. **Out-of-Vocabulary & Confidence Guardrails:** Rather than forcing an arbitrary prediction on gibberish (e.g., `"asdfghjkl"`), `SymptomPredictor` checks both `tfidf.transform(...).nnz > 0` and a minimum top-class probability threshold (`0.14` vs. `0.10` uniform baseline), returning `Unable to predict conditions at this time` when no meaningful signal exists.
 4. **Dual Client + Server Validation:** Empty symptom submissions are caught immediately in the browser and also enforced on the backend via Pydantic field validators (`Please enter at least one symptom`).
 
@@ -51,7 +54,7 @@ ml/
 
 ### Dataset
 
-The mock dataset (`backend/ml/data/mock_symptoms_dataset.csv`) is deterministically generated (`seed=42`) by `backend/ml/dataset.py` with **600 samples** (60 per condition) across 10 conditions:
+The raw mock dataset (`backend/ml/data/mock_symptoms_dataset.csv`) is deterministically generated (`seed=42`) by `backend/ml/dataset.py` with **600 raw samples** (60 per condition) across 10 conditions. After shared `clean_symptoms()` normalization and deduplication via `deduplicate_dataset()`, **553 unique samples** remain (`47` duplicates removed, `54–57` samples per class, `0` exact train/test overlap):
 
 - Common Cold
 - Influenza (Flu)
@@ -66,14 +69,17 @@ The mock dataset (`backend/ml/data/mock_symptoms_dataset.csv`) is deterministica
 
 ### Training & Metrics
 
-`backend/ml/train.py` performs an 80/20 stratified train/test split (`480` train / `120` test), evaluates candidate pipelines with **5-fold Stratified Cross-Validation**, and exports `model.joblib`, `metrics.json`, and `symptom_catalog.json`:
+`backend/ml/train.py` (and the interactive walkthrough in `notebooks/model_training.ipynb`) performs an 80/20 stratified train/test split (`442` train / `111` test, `random_state=42`), compares three candidate models via **5-fold Stratified Cross-Validation**, evaluates held-out test metrics including **Top-3 accuracy**, and exports `model.joblib`, `metrics.json`, and `symptom_catalog.json`:
 
-| Model | 5-Fold CV Accuracy | Held-Out Test Accuracy | Macro F1 | Top-3 Accuracy |
-| --- | --- | --- | --- | --- |
-| **Logistic Regression** (`C=2.5`) | **99.58%** (±0.51%) | **100.00%** | **1.0000** | **100.00%** |
-| Multinomial Naive Bayes (`alpha=0.5`) | 99.38% (±0.83%) | — | — | — |
+| Model | 5-Fold CV Accuracy | 5-Fold CV Macro F1 | Held-Out Test Accuracy | Test Macro F1 | Top-3 Accuracy |
+| --- | --- | --- | --- | --- | --- |
+| **Logistic Regression** (`C=2.5`) | **99.55%** (±0.55%) | **0.9955** (±0.0055) | **99.10%** | **0.9909** | **100.00%** |
+| Multinomial Naive Bayes (`alpha=0.5`) | 99.55% (±0.55%) | 0.9955 (±0.0055) | — | — | — |
+| Random Forest (`n_estimators=200`) | 99.55% (±0.55%) | 0.9954 (±0.0056) | — | — | — |
 
-> **Note on Metrics:** Because the mock dataset is generated from structured symptom profiles, train and test splits share recurring symptom combinations, resulting in near-perfect synthetic scores. Real-world clinical deployment would require validated medical corpora, clinical review, and calibration on noisy patient phrasing.
+**Why Logistic Regression was chosen:** All three candidates match on 5-fold CV accuracy (`99.55%`), while Logistic Regression ties for highest CV macro F1 (`0.9955`) and produces smooth, well-separated multi-class softmax probabilities with low inference latency and a compact serialized artifact. On the held-out 111-sample test set, 110/111 predictions are exact (1 Seasonal Allergies sample predicted as Common Cold, with `100.00%` Top-3 accuracy).
+
+> **Note on Metrics:** Even after exact-string deduplication, the mock dataset is generated from structured symptom profiles, so synthetic performance remains much higher than real-world clinical text. Real-world deployment would require validated medical corpora, clinical review, and probability calibration.
 
 To retrain the model and regenerate evaluation artifacts:
 
@@ -160,27 +166,27 @@ Open `http://localhost:5173` in your browser.
 ```json
 {
   "input_symptoms": ["fever", "chills", "body aches"],
-  "matched_terms": ["aches", "body", "body aches", "chills", "fever"],
+  "matched_terms": ["aches", "body", "body aches", "chills", "chills body", "fever", "fever chills"],
   "model_name": "logistic_regression",
   "predictions": [
     {
       "condition": "Influenza (Flu)",
-      "confidence": 0.9261,
-      "confidence_percent": 92.6,
+      "confidence": 0.9577,
+      "confidence_percent": 95.8,
       "urgency": "Moderate",
       "description": "An acute viral respiratory illness characterized by sudden systemic symptoms.",
       "guidance": "Rest, drink plenty of fluids, and consult a clinician early if high risk or worsening."
     },
     {
-      "condition": "Gastroenteritis",
-      "confidence": 0.0094,
-      "confidence_percent": 0.9,
+      "condition": "Acute Bronchitis",
+      "confidence": 0.0057,
+      "confidence_percent": 0.6,
       "urgency": "Moderate"
     },
     {
-      "condition": "Acute Bronchitis",
-      "confidence": 0.0089,
-      "confidence_percent": 0.9,
+      "condition": "Gastroenteritis",
+      "confidence": 0.0052,
+      "confidence_percent": 0.5,
       "urgency": "Moderate"
     }
   ]
@@ -201,7 +207,7 @@ Open `http://localhost:5173` in your browser.
 
 ## Running Tests
 
-### Backend Tests (17 tests covering ML pipeline, validation, & API)
+### Backend Tests (21 tests covering preprocessing, ML pipeline, validation, & API)
 
 ```powershell
 backend\.venv\Scripts\python.exe -m pytest -v

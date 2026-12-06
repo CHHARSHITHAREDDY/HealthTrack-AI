@@ -17,6 +17,7 @@ from backend.app.schemas import (
     PredictResponse,
 )
 from backend.ml.dataset import CONDITION_METADATA, get_symptom_catalog
+from backend.ml.preprocessing import clean_symptoms
 
 logger = logging.getLogger(__name__)
 
@@ -105,7 +106,11 @@ class SymptomPredictor:
     def predict(self, symptoms: List[str], top_k: int = 3) -> PredictResponse:
         """Predict top health conditions for normalized symptom strings."""
         pipeline = self._ensure_loaded()
-        joined_text = ", ".join(symptoms).strip()
+        cleaned_symptoms = clean_symptoms(symptoms)
+        if not cleaned_symptoms:
+            raise PredictionUnavailableError(PREDICTION_UNAVAILABLE_ERROR)
+
+        joined_text = ", ".join(cleaned_symptoms)
 
         # Reject purely numeric or punctuation-only inputs cleanly
         if not re.search(r"[a-zA-Z]{2,}", joined_text):

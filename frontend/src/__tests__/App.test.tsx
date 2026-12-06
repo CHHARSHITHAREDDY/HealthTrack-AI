@@ -137,4 +137,39 @@ describe("HealthTrack AI App", () => {
     const alert = await screen.findByRole("alert");
     expect(alert).toHaveTextContent(PREDICTION_UNAVAILABLE_ERROR);
   });
+
+  it("displays urgent care banner above results for emergency red-flag symptoms", async () => {
+    vi.spyOn(globalThis, "fetch")
+      .mockResolvedValueOnce(
+        new Response(JSON.stringify(MOCK_CATALOG), { status: 200 })
+      )
+      .mockResolvedValueOnce(
+        new Response(
+          JSON.stringify({
+            ...MOCK_PREDICTIONS,
+            input_symptoms: ["chest pain", "shortness of breath"],
+            emergency: true,
+            emergency_symptoms: ["chest pain", "shortness of breath"],
+            emergency_message:
+              "Seek urgent medical care / call emergency services immediately if you are experiencing these warning symptoms.",
+          }),
+          { status: 200 }
+        )
+      );
+
+    render(<App />);
+    const user = userEvent.setup();
+
+    const input = screen.getByLabelText(/describe or add your symptoms/i);
+    await user.type(input, "chest pain, shortness of breath");
+    await user.click(screen.getByRole("button", { name: /analyze symptoms/i }));
+
+    const alert = await screen.findByRole("alert");
+    expect(alert).toHaveTextContent(
+      /seek urgent medical care \/ call emergency services/i
+    );
+    expect(screen.getByText("Influenza (Flu)")).toBeInTheDocument();
+    expect(screen.getByText("Common Cold")).toBeInTheDocument();
+    expect(screen.getByText("Acute Bronchitis")).toBeInTheDocument();
+  });
 });

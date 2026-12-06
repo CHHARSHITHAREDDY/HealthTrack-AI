@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import re
-from typing import List, Union
+from typing import List, Optional, Union
 
 from pydantic import BaseModel, Field, field_validator
 
@@ -86,6 +86,9 @@ class PredictResponse(BaseModel):
     predictions: List[ConditionPrediction]
     model_name: str
     disclaimer: str
+    emergency: bool = False
+    emergency_symptoms: List[str] = Field(default_factory=list)
+    emergency_message: Optional[str] = None
 
 
 class ErrorResponse(BaseModel):

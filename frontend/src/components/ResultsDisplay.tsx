@@ -1,5 +1,6 @@
 import { useState } from "react";
 import {
+  AlertTriangle,
   ArrowLeft,
   Bookmark,
   Check,
@@ -76,6 +77,23 @@ export function ResultsDisplay({
           </button>
         </div>
       </div>
+
+      {result.emergency && (
+        <div
+          className="alert-banner alert-emergency"
+          role="alert"
+          aria-live="assertive"
+        >
+          <AlertTriangle size={22} aria-hidden="true" />
+          <div>
+            <strong>Seek urgent medical care / call emergency services</strong>
+            <p>
+              {result.emergency_message ||
+                "Your symptoms include emergency warning signs. Please seek immediate medical attention."}
+            </p>
+          </div>
+        </div>
+      )}
 
       <div className="card results-summary-card">
         <div className="summary-header">

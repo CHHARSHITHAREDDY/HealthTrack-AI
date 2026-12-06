@@ -14,6 +14,9 @@ export interface PredictResponse {
   predictions: ConditionPrediction[];
   model_name: string;
   disclaimer: string;
+  emergency?: boolean;
+  emergency_symptoms?: string[];
+  emergency_message?: string | null;
 }
 
 export interface SymptomCatalogResponse {

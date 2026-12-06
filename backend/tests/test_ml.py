@@ -115,6 +115,22 @@ def test_predictor_raises_graceful_error_for_unrecognized_or_modifier_only_input
     assert exc_info.value.message == PREDICTION_UNAVAILABLE_ERROR
 
 
+def test_predictor_flags_emergency_red_flag_symptoms():
+    predictor = SymptomPredictor()
+    predictor.load()
+
+    response = predictor.predict(["chest pain", "shortness of breath"], top_k=3)
+    assert response.emergency is True
+    assert "chest pain" in response.emergency_symptoms
+    assert "shortness of breath" in response.emergency_symptoms
+    assert response.emergency_message is not None
+    assert len(response.predictions) >= 3
+
+    normal = predictor.predict(["runny nose", "sneezing"], top_k=3)
+    assert normal.emergency is False
+    assert normal.emergency_symptoms == []
+
+
 def test_predictor_raises_graceful_error_when_model_missing(tmp_path):
     missing_model = Path(tmp_path) / "nonexistent.joblib"
     predictor = SymptomPredictor(model_path=missing_model)

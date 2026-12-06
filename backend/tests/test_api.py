@@ -49,6 +49,20 @@ def test_valid_symptom_prediction_returns_at_least_three_conditions():
         assert data["disclaimer"]
 
 
+def test_emergency_symptoms_return_emergency_flag_with_three_conditions():
+    with TestClient(create_app()) as client:
+        res = client.post(
+            "/api/predict",
+            json={"symptoms": ["chest pain", "shortness of breath"]},
+        )
+        assert res.status_code == 200
+        data = res.json()
+        assert data["emergency"] is True
+        assert "chest pain" in data["emergency_symptoms"]
+        assert "shortness of breath" in data["emergency_symptoms"]
+        assert len(data["predictions"]) >= 3
+
+
 def test_unrecognized_symptoms_return_unavailable_prediction_error():
     with TestClient(create_app()) as client:
         for payload in [

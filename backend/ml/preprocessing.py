@@ -38,6 +38,51 @@ MODIFIER_WORDS = frozenset(
 _SPLIT_PATTERN = re.compile(r"[,;\n]+")
 _SPACE_PATTERN = re.compile(r"\s+")
 
+EMERGENCY_SYMPTOM_PHRASES = (
+    "chest pain",
+    "shortness of breath",
+    "difficulty breathing",
+    "trouble breathing",
+    "severe bleeding",
+    "heavy bleeding",
+    "uncontrolled bleeding",
+    "fainting",
+    "loss of consciousness",
+    "face drooping",
+    "slurred speech",
+    "arm weakness",
+    "sudden severe headache",
+    "coughing up blood",
+    "seizure",
+    "suicidal thoughts",
+    "blue lips",
+)
+
+
+def detect_emergency_symptoms(
+    raw: Union[str, Sequence[str], Iterable[str]],
+) -> List[str]:
+    """Identify emergency red-flag symptoms from raw or cleaned symptom input."""
+    if isinstance(raw, str):
+        parts = _SPLIT_PATTERN.split(raw)
+    else:
+        parts = []
+        for item in raw:
+            if isinstance(item, str):
+                parts.extend(_SPLIT_PATTERN.split(item))
+
+    normalized_chunks = [
+        _SPACE_PATTERN.sub(" ", part.strip().lower()) for part in parts if part.strip()
+    ]
+    cleaned_chunks = clean_symptoms(raw)
+    searchable_text = " , ".join(normalized_chunks + cleaned_chunks)
+
+    matched: List[str] = []
+    for phrase in EMERGENCY_SYMPTOM_PHRASES:
+        if re.search(rf"\b{re.escape(phrase)}\b", searchable_text):
+            matched.append(phrase)
+    return matched
+
 
 def clean_symptoms(raw: Union[str, Sequence[str], Iterable[str]]) -> List[str]:
     """Normalize symptom input consistently across training and prediction.

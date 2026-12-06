@@ -304,6 +304,25 @@ kbd {
   color: var(--error-text);
 }
 
+.alert-emergency {
+  background: #fef2f2;
+  border: 2px solid #dc2626;
+  color: #991b1b;
+  box-shadow: 0 6px 18px rgba(220, 38, 38, 0.14);
+}
+
+.alert-emergency strong {
+  display: block;
+  font-size: 1.02rem;
+  color: #7f1d1d;
+  margin-bottom: 4px;
+}
+
+.alert-emergency p {
+  margin: 0;
+  font-weight: 400;
+}
+
 .alert-disclaimer {
   margin-top: 20px;
   margin-bottom: 0;

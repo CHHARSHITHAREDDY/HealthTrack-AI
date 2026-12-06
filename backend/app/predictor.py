@@ -17,7 +17,7 @@ from backend.app.schemas import (
     PredictResponse,
 )
 from backend.ml.dataset import CONDITION_METADATA, get_symptom_catalog
-from backend.ml.preprocessing import clean_symptoms
+from backend.ml.preprocessing import clean_symptoms, detect_emergency_symptoms
 
 logger = logging.getLogger(__name__)
 
@@ -166,10 +166,22 @@ class SymptomPredictor:
                 )
             )
 
+        emergency_matches = detect_emergency_symptoms(symptoms)
+        is_emergency = len(emergency_matches) > 0
+        emergency_message = (
+            "Seek urgent medical care / call emergency services immediately if you "
+            "are experiencing these warning symptoms."
+            if is_emergency
+            else None
+        )
+
         return PredictResponse(
             input_symptoms=symptoms,
             matched_terms=matched_terms,
             predictions=predictions,
             model_name=self._model_name,
             disclaimer=MEDICAL_DISCLAIMER,
+            emergency=is_emergency,
+            emergency_symptoms=emergency_matches,
+            emergency_message=emergency_message,
         )

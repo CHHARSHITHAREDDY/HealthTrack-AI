@@ -51,12 +51,13 @@ def test_valid_symptom_prediction_returns_at_least_three_conditions():
 
 def test_unrecognized_symptoms_return_unavailable_prediction_error():
     with TestClient(create_app()) as client:
-        res = client.post(
-            "/api/predict",
-            json={"symptoms": ["xyzzy unknown token"]},
-        )
-        assert res.status_code == 422
-        assert res.json()["detail"] == PREDICTION_UNAVAILABLE_ERROR
+        for payload in [
+            {"symptoms": ["xyzzy unknown token"]},
+            {"symptoms": ["mild, severe"]},
+        ]:
+            res = client.post("/api/predict", json=payload)
+            assert res.status_code == 422
+            assert res.json()["detail"] == PREDICTION_UNAVAILABLE_ERROR
 
 
 def test_internal_model_failure_returns_graceful_error():

@@ -67,6 +67,9 @@ def test_training_and_cv_comparison_metrics(tmp_path, monkeypatch):
     assert summary["test_metrics"]["accuracy"] >= 0.85
     assert summary["test_metrics"]["macro_f1"] >= 0.85
     assert summary["test_metrics"]["top_3_accuracy"] >= 0.95
+    assert "noisy_test_metrics" in summary
+    assert 0.50 <= summary["noisy_test_metrics"]["accuracy"] <= 1.0
+    assert summary["noisy_test_metrics"]["top_3_accuracy"] >= 0.85
     assert MODEL_PATH.exists()
 
 

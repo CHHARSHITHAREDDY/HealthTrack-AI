@@ -10,9 +10,10 @@ backend/ml/artifacts/.
 from __future__ import annotations
 
 import json
+import random
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Sequence, Tuple
 
 import joblib
 import numpy as np
@@ -32,11 +33,13 @@ from sklearn.pipeline import Pipeline
 
 from backend.ml.dataset import (
     CONDITION_METADATA,
+    CONDITION_PROFILES,
     deduplicate_dataset,
     generate_mock_dataset,
     get_symptom_catalog,
     load_or_create_dataset,
 )
+from backend.ml.preprocessing import clean_symptom_text, clean_symptoms
 
 ARTIFACTS_DIR = Path(__file__).resolve().parent / "artifacts"
 MODEL_PATH = ARTIFACTS_DIR / "model.joblib"
@@ -68,6 +71,48 @@ def build_pipeline(classifier: Any) -> Pipeline:
             ("clf", classifier),
         ]
     )
+
+
+def perturb_test_inputs(
+    texts: Sequence[str],
+    labels: Sequence[str],
+    seed: int = 42,
+) -> List[str]:
+    """Create noisy test inputs by dropping one symptom and adding one unrelated symptom."""
+    rng = random.Random(seed)
+    condition_symptom_sets: Dict[str, set[str]] = {}
+    all_clean_symptoms: set[str] = set()
+
+    for profile in CONDITION_PROFILES:
+        cleaned_set = {
+            clean_symptom_text(sym)
+            for sym in profile.core_symptoms + profile.secondary_symptoms
+        }
+        cleaned_set.discard("")
+        condition_symptom_sets[profile.name] = cleaned_set
+        all_clean_symptoms.update(cleaned_set)
+
+    sorted_catalog = sorted(all_clean_symptoms)
+    noisy_texts: List[str] = []
+
+    for text, label in zip(texts, labels):
+        parts = clean_symptoms(text)
+        if len(parts) > 1:
+            drop_idx = rng.randrange(len(parts))
+            remaining = parts[:drop_idx] + parts[drop_idx + 1 :]
+        else:
+            remaining = list(parts)
+
+        owned = condition_symptom_sets.get(label, set())
+        unrelated_pool = [
+            sym for sym in sorted_catalog if sym not in owned and sym not in remaining
+        ]
+        if unrelated_pool:
+            remaining.append(rng.choice(unrelated_pool))
+
+        noisy_texts.append(clean_symptom_text(remaining))
+
+    return noisy_texts
 
 
 def train_and_evaluate(
@@ -150,6 +195,15 @@ def train_and_evaluate(
     report_dict = classification_report(y_test, y_pred, output_dict=True)
     cm = confusion_matrix(y_test, y_pred, labels=classes).tolist()
 
+    X_test_noisy = perturb_test_inputs(X_test, y_test, seed=seed)
+    y_noisy_pred = best_pipeline.predict(X_test_noisy)
+    y_noisy_proba = best_pipeline.predict_proba(X_test_noisy)
+    noisy_accuracy = float(accuracy_score(y_test, y_noisy_pred))
+    noisy_macro_f1 = float(f1_score(y_test, y_noisy_pred, average="macro"))
+    noisy_top3_accuracy = float(
+        top_k_accuracy_score(y_test, y_noisy_proba, k=3, labels=classes)
+    )
+
     # Refit chosen architecture on full deduplicated dataset for production serving
     final_pipeline = candidates[best_name]
     final_pipeline.fit(texts, labels)
@@ -184,6 +238,11 @@ def train_and_evaluate(
             "macro_f1": round(test_macro_f1, 4),
             "top_3_accuracy": round(test_top3_accuracy, 4),
         },
+        "noisy_test_metrics": {
+            "accuracy": round(noisy_accuracy, 4),
+            "macro_f1": round(noisy_macro_f1, 4),
+            "top_3_accuracy": round(noisy_top3_accuracy, 4),
+        },
         "confusion_matrix": cm,
         "per_class_report": report_dict,
     }
@@ -201,7 +260,9 @@ if __name__ == "__main__":
         f"samples (removed {summary['duplicates_removed']} duplicates) | "
         f"Test Accuracy: {summary['test_metrics']['accuracy']:.2%} | "
         f"Macro F1: {summary['test_metrics']['macro_f1']:.4f} | "
-        f"Top-3 Accuracy: {summary['test_metrics']['top_3_accuracy']:.2%}"
+        f"Top-3 Accuracy: {summary['test_metrics']['top_3_accuracy']:.2%} | "
+        f"Noisy Accuracy: {summary['noisy_test_metrics']['accuracy']:.2%} | "
+        f"Noisy Top-3: {summary['noisy_test_metrics']['top_3_accuracy']:.2%}"
     )
     for model_key, stats in summary["cross_validation"].items():
         print(

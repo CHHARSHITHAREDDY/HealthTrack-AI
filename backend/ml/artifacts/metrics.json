@@ -1,0 +1,110 @@
+{
+  "model_name": "logistic_regression",
+  "trained_at": "2026-12-06T11:58:29.973567+00:00",
+  "dataset_size": 600,
+  "num_conditions": 10,
+  "conditions": [
+    "Acute Bronchitis",
+    "Common Cold",
+    "Gastroenteritis",
+    "Influenza (Flu)",
+    "Migraine",
+    "Seasonal Allergies (Allergic Rhinitis)",
+    "Sinusitis",
+    "Streptococcal Pharyngitis (Strep Throat)",
+    "Tension Headache",
+    "Urinary Tract Infection (UTI)"
+  ],
+  "train_size": 480,
+  "test_size": 120,
+  "cross_validation": {
+    "logistic_regression": {
+      "cv_accuracy_mean": 0.9958,
+      "cv_accuracy_std": 0.0051
+    },
+    "multinomial_nb": {
+      "cv_accuracy_mean": 0.9938,
+      "cv_accuracy_std": 0.0083
+    }
+  },
+  "test_metrics": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "top_3_accuracy": 1.0
+  },
+  "per_class_report": {
+    "Acute Bronchitis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Common Cold": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Gastroenteritis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Influenza (Flu)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Migraine": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Seasonal Allergies (Allergic Rhinitis)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Sinusitis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Streptococcal Pharyngitis (Strep Throat)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Tension Headache": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Urinary Tract Infection (UTI)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    }
+  }
+}

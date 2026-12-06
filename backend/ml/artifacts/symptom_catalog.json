@@ -1,0 +1,207 @@
+{
+  "symptoms": [
+    "abdominal cramps",
+    "blurred vision",
+    "body aches",
+    "burning sensation",
+    "chest congestion",
+    "chest tightness",
+    "chills",
+    "cloudy urine",
+    "cough",
+    "dehydration",
+    "diarrhea",
+    "dizziness",
+    "dry cough",
+    "dull headache",
+    "facial pain",
+    "fatigue",
+    "fever",
+    "frequent urination",
+    "headache",
+    "high fever",
+    "itchy eyes",
+    "itchy throat",
+    "loss of appetite",
+    "low-grade fever",
+    "lower abdominal pain",
+    "mild cough",
+    "mild fatigue",
+    "mild fever",
+    "mild headache",
+    "mucus production",
+    "nasal congestion",
+    "nausea",
+    "neck stiffness",
+    "one-sided headache",
+    "painful swallowing",
+    "painful urination",
+    "pelvic pain",
+    "persistent cough",
+    "post-nasal drip",
+    "reduced sense of smell",
+    "runny nose",
+    "scalp tenderness",
+    "sensitivity to light",
+    "sensitivity to sound",
+    "severe sore throat",
+    "shortness of breath",
+    "shoulder tension",
+    "sinus pressure",
+    "sneezing",
+    "sore throat",
+    "swollen lymph nodes",
+    "thick nasal discharge",
+    "throbbing headache",
+    "tightness around forehead",
+    "toothache",
+    "trouble concentrating",
+    "urgency to urinate",
+    "vomiting",
+    "watery eyes",
+    "wheezing",
+    "white patches on tonsils"
+  ],
+  "conditions": [
+    {
+      "name": "Common Cold",
+      "description": "A mild viral upper respiratory infection affecting the nose and throat.",
+      "guidance": "Rest, stay hydrated, and consider over-the-counter saline sprays or throat lozenges.",
+      "urgency": "Low",
+      "common_symptoms": [
+        "runny nose",
+        "sneezing",
+        "sore throat",
+        "nasal congestion",
+        "mild cough",
+        "mild fatigue"
+      ]
+    },
+    {
+      "name": "Influenza (Flu)",
+      "description": "An acute viral respiratory illness characterized by sudden systemic symptoms.",
+      "guidance": "Rest, drink plenty of fluids, and consult a clinician early if high risk or worsening.",
+      "urgency": "Moderate",
+      "common_symptoms": [
+        "high fever",
+        "body aches",
+        "chills",
+        "fatigue",
+        "dry cough",
+        "headache"
+      ]
+    },
+    {
+      "name": "Seasonal Allergies (Allergic Rhinitis)",
+      "description": "An immune reaction to airborne allergens such as pollen, dust, or pet dander.",
+      "guidance": "Minimize allergen exposure and ask a pharmacist or doctor about antihistamines.",
+      "urgency": "Low",
+      "common_symptoms": [
+        "itchy eyes",
+        "sneezing",
+        "runny nose",
+        "itchy throat",
+        "nasal congestion",
+        "watery eyes"
+      ]
+    },
+    {
+      "name": "Migraine",
+      "description": "A neurological headache disorder often accompanied by sensory sensitivity and nausea.",
+      "guidance": "Rest in a quiet, dark room, hydrate, and discuss recurring episodes with a doctor.",
+      "urgency": "Moderate",
+      "common_symptoms": [
+        "throbbing headache",
+        "sensitivity to light",
+        "nausea",
+        "sensitivity to sound",
+        "blurred vision",
+        "dizziness"
+      ]
+    },
+    {
+      "name": "Gastroenteritis",
+      "description": "Inflammation of the stomach and intestines, commonly caused by a viral or bacterial bug.",
+      "guidance": "Prioritize oral rehydration with electrolytes and seek care if unable to keep fluids down.",
+      "urgency": "Moderate",
+      "common_symptoms": [
+        "nausea",
+        "vomiting",
+        "diarrhea",
+        "abdominal cramps",
+        "low-grade fever",
+        "loss of appetite"
+      ]
+    },
+    {
+      "name": "Streptococcal Pharyngitis (Strep Throat)",
+      "description": "A bacterial throat infection causing painful swallowing and swollen tonsils.",
+      "guidance": "See a healthcare provider for a rapid strep test to confirm whether antibiotics are needed.",
+      "urgency": "Moderate",
+      "common_symptoms": [
+        "severe sore throat",
+        "painful swallowing",
+        "fever",
+        "swollen lymph nodes",
+        "white patches on tonsils",
+        "headache"
+      ]
+    },
+    {
+      "name": "Acute Bronchitis",
+      "description": "Inflammation of the bronchial tubes causing persistent coughing and mucus production.",
+      "guidance": "Use a humidifier, stay hydrated, and seek medical care if breathing becomes difficult.",
+      "urgency": "Moderate",
+      "common_symptoms": [
+        "persistent cough",
+        "chest congestion",
+        "mucus production",
+        "wheezing",
+        "shortness of breath",
+        "fatigue"
+      ]
+    },
+    {
+      "name": "Urinary Tract Infection (UTI)",
+      "description": "A bacterial infection in the urinary tract affecting the bladder or urethra.",
+      "guidance": "Drink water and consult a healthcare provider promptly for urinalysis and treatment.",
+      "urgency": "Moderate",
+      "common_symptoms": [
+        "painful urination",
+        "frequent urination",
+        "burning sensation",
+        "pelvic pain",
+        "cloudy urine",
+        "urgency to urinate"
+      ]
+    },
+    {
+      "name": "Tension Headache",
+      "description": "The most common type of headache, typically felt as a dull, tight band around the head.",
+      "guidance": "Take breaks from screens, manage stress, stretch neck muscles, and stay hydrated.",
+      "urgency": "Low",
+      "common_symptoms": [
+        "dull headache",
+        "tightness around forehead",
+        "neck stiffness",
+        "shoulder tension",
+        "mild fatigue",
+        "scalp tenderness"
+      ]
+    },
+    {
+      "name": "Sinusitis",
+      "description": "Inflammation or infection of the sinus cavities causing facial pressure and congestion.",
+      "guidance": "Try warm compresses, steam inhalation, and consult a clinician if symptoms last over 10 days.",
+      "urgency": "Low",
+      "common_symptoms": [
+        "sinus pressure",
+        "facial pain",
+        "nasal congestion",
+        "thick nasal discharge",
+        "headache",
+        "reduced sense of smell"
+      ]
+    }
+  ]
+}

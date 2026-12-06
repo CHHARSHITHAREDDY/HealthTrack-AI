@@ -1,0 +1,601 @@
+symptoms,condition
+"nasal congestion with sore throat and sneezing, mild cough",Common Cold
+"runny nose, mild cough, mild fatigue and sore throat",Common Cold
+"nasal congestion, sneezing, sore throat, runny nose, mild fatigue",Common Cold
+"mild cough, nasal congestion, runny nose, sneezing, sore throat and mild headache",Common Cold
+"mild headache, nasal congestion, runny nose",Common Cold
+"mild cough, runny nose, and feeling a bit tired, watery eyes",Common Cold
+"mild fatigue, sore throat, mild cough, nasal congestion",Common Cold
+"watery eyes, mild cough, sneezing, sore throat, runny nose and nasal congestion",Common Cold
+"mild fatigue, nasal congestion, sore throat, sneezing",Common Cold
+"nasal congestion, runny nose, sore throat, mild fatigue and sneezing",Common Cold
+"nasal congestion with sore throat and sneezing, watery eyes",Common Cold
+runny nose and sneezing,Common Cold
+"nasal congestion, sore throat, sneezing",Common Cold
+"nasal congestion, runny nose, mild fatigue, sneezing and mild cough",Common Cold
+"runny nose, nasal congestion, sneezing, mild cough, sore throat",Common Cold
+"nasal congestion with sore throat and sneezing, mild headache",Common Cold
+"sneezing, runny nose, sore throat, nasal congestion",Common Cold
+"watery eyes, mild fatigue, sneezing, sore throat, runny nose and nasal congestion",Common Cold
+"sneezing, runny nose, nasal congestion, sore throat",Common Cold
+"nasal congestion, mild cough, runny nose, sore throat, mild headache and sneezing",Common Cold
+"nasal congestion with sore throat and sneezing, mild cough",Common Cold
+"runny nose, nasal congestion, mild fatigue and mild cough",Common Cold
+"nasal congestion, runny nose, mild fatigue, watery eyes, sore throat",Common Cold
+sneezing and runny nose,Common Cold
+"sore throat, mild cough, mild fatigue, sneezing",Common Cold
+"stuffed nose and sneezing with a scratchy throat, mild cough",Common Cold
+"runny nose, mild fatigue, sore throat",Common Cold
+"mild headache, sneezing, sore throat and mild cough",Common Cold
+"nasal congestion, sneezing",Common Cold
+"runny nose, sore throat, nasal congestion and mild cough",Common Cold
+"stuffed nose and sneezing with a scratchy throat, mild fatigue",Common Cold
+nasal congestion and runny nose,Common Cold
+"mild cough, nasal congestion, runny nose",Common Cold
+"runny nose, mild fatigue, nasal congestion and mild cough",Common Cold
+"mild headache, nasal congestion, runny nose",Common Cold
+"mild cough, runny nose, and feeling a bit tired, mild headache",Common Cold
+"watery eyes, sore throat, nasal congestion, runny nose",Common Cold
+"nasal congestion, sneezing, sore throat, runny nose and mild cough",Common Cold
+"nasal congestion, sore throat, runny nose, sneezing",Common Cold
+"mild cough, sneezing, sore throat, watery eyes and runny nose",Common Cold
+"mild cough, runny nose, and feeling a bit tired, watery eyes",Common Cold
+sore throat and nasal congestion,Common Cold
+"sore throat, mild cough, sneezing, watery eyes",Common Cold
+"nasal congestion, sneezing, mild cough and sore throat",Common Cold
+"runny nose, mild fatigue, nasal congestion",Common Cold
+"nasal congestion with sore throat and sneezing, mild fatigue",Common Cold
+"runny nose, sore throat, nasal congestion, watery eyes, sneezing",Common Cold
+"runny nose, sneezing and nasal congestion",Common Cold
+"sore throat, mild headache, watery eyes, nasal congestion",Common Cold
+"nasal congestion, sore throat, runny nose and sneezing",Common Cold
+"mild cough, runny nose, and feeling a bit tired, mild cough",Common Cold
+"sneezing, runny nose and sore throat",Common Cold
+"mild cough, sneezing, mild headache, nasal congestion, sore throat, runny nose",Common Cold
+"nasal congestion, runny nose and sneezing",Common Cold
+"sneezing, mild fatigue, sore throat",Common Cold
+"nasal congestion with sore throat and sneezing, mild fatigue",Common Cold
+"sore throat, runny nose, sneezing, watery eyes",Common Cold
+sore throat and runny nose,Common Cold
+"nasal congestion, sneezing",Common Cold
+"sneezing, mild cough, nasal congestion, runny nose and watery eyes",Common Cold
+"exhausted with muscle pain, fever, and dry cough, loss of appetite",Influenza (Flu)
+"chills, fatigue, dry cough and sore throat",Influenza (Flu)
+"body aches, chills, fatigue, headache, high fever",Influenza (Flu)
+"chills, headache, body aches, high fever, sore throat and fatigue",Influenza (Flu)
+"chills, headache, body aches, dry cough, fatigue",Influenza (Flu)
+"chills, headache, fatigue, and sore muscles, sore throat",Influenza (Flu)
+"high fever, body aches",Influenza (Flu)
+"body aches, high fever and loss of appetite",Influenza (Flu)
+"chills, headache, dry cough, body aches, high fever, fatigue",Influenza (Flu)
+"body aches, high fever, loss of appetite and headache",Influenza (Flu)
+"exhausted with muscle pain, fever, and dry cough, fever",Influenza (Flu)
+"fatigue, loss of appetite, high fever, fever, chills and body aches",Influenza (Flu)
+"chills, high fever, fatigue, body aches",Influenza (Flu)
+"chills, headache, high fever, loss of appetite and fatigue",Influenza (Flu)
+"high fever, fatigue, body aches, headache",Influenza (Flu)
+"chills, headache, fatigue, and sore muscles, loss of appetite",Influenza (Flu)
+"fatigue, chills, body aches",Influenza (Flu)
+"fatigue, body aches and chills",Influenza (Flu)
+"high fever, loss of appetite, chills, fatigue, headache",Influenza (Flu)
+"headache, loss of appetite, high fever and fatigue",Influenza (Flu)
+"exhausted with muscle pain, fever, and dry cough, headache",Influenza (Flu)
+"loss of appetite, body aches, chills and fatigue",Influenza (Flu)
+"body aches, headache, dry cough, high fever",Influenza (Flu)
+high fever and body aches,Influenza (Flu)
+"loss of appetite, high fever, sore throat, chills, fatigue",Influenza (Flu)
+"sudden high fever, chills, and severe body aches, sore throat",Influenza (Flu)
+"body aches, high fever, fever, loss of appetite",Influenza (Flu)
+"dry cough, sore throat, high fever and body aches",Influenza (Flu)
+"loss of appetite, body aches, chills, high fever, fatigue",Influenza (Flu)
+"body aches, high fever, fatigue, chills and fever",Influenza (Flu)
+"chills, headache, fatigue, and sore muscles, fever",Influenza (Flu)
+"body aches, fatigue, loss of appetite and high fever",Influenza (Flu)
+"high fever, fatigue, body aches",Influenza (Flu)
+"body aches, fever, fatigue and chills",Influenza (Flu)
+"body aches, fatigue",Influenza (Flu)
+"chills, headache, fatigue, and sore muscles, loss of appetite",Influenza (Flu)
+"fatigue, sore throat, headache, high fever, body aches, chills",Influenza (Flu)
+"sore throat, chills, body aches, loss of appetite and fatigue",Influenza (Flu)
+"dry cough, headache, body aches, fatigue",Influenza (Flu)
+"headache, chills, sore throat, high fever and fatigue",Influenza (Flu)
+"chills, headache, fatigue, and sore muscles, fever",Influenza (Flu)
+"fever, high fever and fatigue",Influenza (Flu)
+"fatigue, loss of appetite, high fever, body aches, chills",Influenza (Flu)
+"fatigue, loss of appetite, body aches and high fever",Influenza (Flu)
+"high fever, chills",Influenza (Flu)
+"sudden high fever, chills, and severe body aches, fever",Influenza (Flu)
+"fever, body aches, chills, loss of appetite, fatigue",Influenza (Flu)
+"dry cough, chills, body aches, high fever, headache and fatigue",Influenza (Flu)
+"fatigue, body aches, headache, high fever",Influenza (Flu)
+"fever, fatigue, high fever, body aches and chills",Influenza (Flu)
+"chills, headache, fatigue, and sore muscles, headache",Influenza (Flu)
+"high fever, chills and fatigue",Influenza (Flu)
+"fatigue, chills, body aches",Influenza (Flu)
+"fatigue, body aches, dry cough, high fever and fever",Influenza (Flu)
+"chills, body aches",Influenza (Flu)
+"chills, headache, fatigue, and sore muscles, sore throat",Influenza (Flu)
+"body aches, high fever, chills, fatigue",Influenza (Flu)
+"sore throat, body aches, fatigue, high fever and chills",Influenza (Flu)
+"dry cough, chills, body aches, fatigue, fever",Influenza (Flu)
+"fatigue, chills and high fever",Influenza (Flu)
+"allergy flare up with itchy throat and nasal congestion, nasal congestion",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, mild fatigue, runny nose and sinus pressure",Seasonal Allergies (Allergic Rhinitis)
+"mild fatigue, nasal congestion, runny nose, itchy throat, sneezing",Seasonal Allergies (Allergic Rhinitis)
+"runny nose, sneezing, mild fatigue, nasal congestion and itchy eyes",Seasonal Allergies (Allergic Rhinitis)
+"sneezing, runny nose, watery eyes, itchy throat, mild fatigue",Seasonal Allergies (Allergic Rhinitis)
+"allergy flare up with itchy throat and nasal congestion, watery eyes",Seasonal Allergies (Allergic Rhinitis)
+"sinus pressure, itchy eyes, runny nose, mild fatigue, sneezing, itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, sneezing, itchy eyes, runny nose, watery eyes and sinus pressure",Seasonal Allergies (Allergic Rhinitis)
+"mild fatigue, runny nose, sneezing, nasal congestion",Seasonal Allergies (Allergic Rhinitis)
+"runny nose, nasal congestion, itchy throat, itchy eyes and sneezing",Seasonal Allergies (Allergic Rhinitis)
+"itchy watery eyes with constant sneezing and runny nose, mild fatigue",Seasonal Allergies (Allergic Rhinitis)
+"sneezing, watery eyes, itchy throat and nasal congestion",Seasonal Allergies (Allergic Rhinitis)
+"runny nose, mild fatigue, itchy eyes, itchy throat, sneezing, watery eyes",Seasonal Allergies (Allergic Rhinitis)
+"itchy eyes, watery eyes, nasal congestion and runny nose",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, runny nose, itchy eyes",Seasonal Allergies (Allergic Rhinitis)
+"allergy flare up with itchy throat and nasal congestion, sinus pressure",Seasonal Allergies (Allergic Rhinitis)
+"watery eyes, itchy throat, sneezing, itchy eyes",Seasonal Allergies (Allergic Rhinitis)
+"mild fatigue, sneezing, itchy throat, runny nose and itchy eyes",Seasonal Allergies (Allergic Rhinitis)
+"sneezing, itchy eyes, sinus pressure, itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"mild fatigue, itchy eyes, runny nose, sneezing and itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"sneezing fits, itchy eyes, and clear runny nose, sinus pressure",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, runny nose, sneezing, itchy eyes and nasal congestion",Seasonal Allergies (Allergic Rhinitis)
+"runny nose, itchy eyes, itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"runny nose, watery eyes, itchy throat, itchy eyes, sinus pressure and sneezing",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, mild fatigue, runny nose",Seasonal Allergies (Allergic Rhinitis)
+"itchy watery eyes with constant sneezing and runny nose, sinus pressure",Seasonal Allergies (Allergic Rhinitis)
+"itchy eyes, mild fatigue, sinus pressure, itchy throat, runny nose, sneezing",Seasonal Allergies (Allergic Rhinitis)
+"sinus pressure, runny nose, itchy throat and nasal congestion",Seasonal Allergies (Allergic Rhinitis)
+"sneezing, itchy eyes, itchy throat, runny nose",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, runny nose and itchy eyes",Seasonal Allergies (Allergic Rhinitis)
+"sneezing fits, itchy eyes, and clear runny nose, mild fatigue",Seasonal Allergies (Allergic Rhinitis)
+"itchy eyes, nasal congestion, itchy throat, sneezing and runny nose",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, sneezing, mild fatigue, watery eyes",Seasonal Allergies (Allergic Rhinitis)
+"itchy eyes, nasal congestion, sinus pressure, sneezing and runny nose",Seasonal Allergies (Allergic Rhinitis)
+"itchy eyes, runny nose, sinus pressure",Seasonal Allergies (Allergic Rhinitis)
+"itchy watery eyes with constant sneezing and runny nose, mild fatigue",Seasonal Allergies (Allergic Rhinitis)
+"sneezing, itchy eyes, itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"runny nose, watery eyes, sneezing, sinus pressure, itchy eyes and itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"nasal congestion, sneezing, runny nose",Seasonal Allergies (Allergic Rhinitis)
+"itchy eyes, nasal congestion, sinus pressure and runny nose",Seasonal Allergies (Allergic Rhinitis)
+"allergy flare up with itchy throat and nasal congestion, watery eyes",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, watery eyes, sneezing, itchy eyes and runny nose",Seasonal Allergies (Allergic Rhinitis)
+"mild fatigue, runny nose, itchy eyes, itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"mild fatigue, sneezing, itchy eyes, watery eyes, runny nose and itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, runny nose",Seasonal Allergies (Allergic Rhinitis)
+"itchy watery eyes with constant sneezing and runny nose, watery eyes",Seasonal Allergies (Allergic Rhinitis)
+"sneezing, itchy throat, runny nose, mild fatigue, sinus pressure",Seasonal Allergies (Allergic Rhinitis)
+"itchy throat, sneezing, runny nose, mild fatigue, watery eyes and itchy eyes",Seasonal Allergies (Allergic Rhinitis)
+"runny nose, sinus pressure, sneezing, itchy throat",Seasonal Allergies (Allergic Rhinitis)
+itchy eyes and itchy throat,Seasonal Allergies (Allergic Rhinitis)
+"itchy watery eyes with constant sneezing and runny nose, sinus pressure",Seasonal Allergies (Allergic Rhinitis)
+"mild fatigue, sinus pressure, runny nose and itchy eyes",Seasonal Allergies (Allergic Rhinitis)
+"runny nose, itchy throat, itchy eyes, sneezing, nasal congestion",Seasonal Allergies (Allergic Rhinitis)
+runny nose and itchy throat,Seasonal Allergies (Allergic Rhinitis)
+"sneezing, itchy throat, nasal congestion",Seasonal Allergies (Allergic Rhinitis)
+"itchy watery eyes with constant sneezing and runny nose, watery eyes",Seasonal Allergies (Allergic Rhinitis)
+"mild fatigue, itchy throat, runny nose, nasal congestion, sneezing",Seasonal Allergies (Allergic Rhinitis)
+"itchy eyes, sneezing, mild fatigue, watery eyes, itchy throat and runny nose",Seasonal Allergies (Allergic Rhinitis)
+"sinus pressure, itchy throat, nasal congestion, sneezing, runny nose, itchy eyes",Seasonal Allergies (Allergic Rhinitis)
+"watery eyes, sinus pressure, sneezing, runny nose and itchy throat",Seasonal Allergies (Allergic Rhinitis)
+"pounding headache, blurred vision, and sensitivity to sound, one-sided headache",Migraine
+"blurred vision, sensitivity to light, nausea, one-sided headache, sensitivity to sound and throbbing headache",Migraine
+"sensitivity to light, one-sided headache, throbbing headache, sensitivity to sound",Migraine
+"sensitivity to sound, one-sided headache, nausea, vomiting, throbbing headache and sensitivity to light",Migraine
+"sensitivity to light, nausea, dizziness, one-sided headache, sensitivity to sound",Migraine
+"severe throbbing one-sided headache with nausea and light sensitivity, one-sided headache",Migraine
+"sensitivity to light, throbbing headache, sensitivity to sound, nausea, one-sided headache",Migraine
+"throbbing headache, dizziness, sensitivity to light and nausea",Migraine
+"throbbing headache, dizziness, sensitivity to light, blurred vision, nausea, sensitivity to sound",Migraine
+"sensitivity to light, nausea, sensitivity to sound and throbbing headache",Migraine
+"migraine pain with dizziness, nausea, and bright light bothers eyes, vomiting",Migraine
+"throbbing headache, sensitivity to light and one-sided headache",Migraine
+"sensitivity to sound, sensitivity to light, dizziness, throbbing headache, vomiting",Migraine
+"sensitivity to light, throbbing headache and nausea",Migraine
+"nausea, blurred vision, sensitivity to sound, sensitivity to light, dizziness",Migraine
+"migraine pain with dizziness, nausea, and bright light bothers eyes, dizziness",Migraine
+"sensitivity to light, sensitivity to sound",Migraine
+"vomiting, sensitivity to light, sensitivity to sound and nausea",Migraine
+"throbbing headache, one-sided headache, nausea",Migraine
+"vomiting, sensitivity to light, throbbing headache, sensitivity to sound, nausea and dizziness",Migraine
+"pounding headache, blurred vision, and sensitivity to sound, one-sided headache",Migraine
+"sensitivity to sound, vomiting, nausea, throbbing headache and sensitivity to light",Migraine
+"throbbing headache, dizziness, sensitivity to sound",Migraine
+"throbbing headache, nausea and blurred vision",Migraine
+"sensitivity to sound, sensitivity to light, nausea, throbbing headache",Migraine
+"severe throbbing one-sided headache with nausea and light sensitivity, one-sided headache",Migraine
+"sensitivity to light, nausea, one-sided headache, sensitivity to sound, blurred vision",Migraine
+"sensitivity to sound, vomiting and sensitivity to light",Migraine
+"sensitivity to sound, sensitivity to light",Migraine
+"vomiting, throbbing headache, sensitivity to light, sensitivity to sound and nausea",Migraine
+"migraine pain with dizziness, nausea, and bright light bothers eyes, dizziness",Migraine
+"nausea, sensitivity to sound and sensitivity to light",Migraine
+"one-sided headache, throbbing headache, nausea",Migraine
+nausea and throbbing headache,Migraine
+"throbbing headache, sensitivity to light",Migraine
+"migraine pain with dizziness, nausea, and bright light bothers eyes, dizziness",Migraine
+"blurred vision, sensitivity to light, sensitivity to sound, nausea, throbbing headache",Migraine
+"sensitivity to sound, blurred vision and sensitivity to light",Migraine
+"throbbing headache, one-sided headache, nausea, sensitivity to sound, vomiting",Migraine
+"nausea, sensitivity to sound, throbbing headache and sensitivity to light",Migraine
+"severe throbbing one-sided headache with nausea and light sensitivity, blurred vision",Migraine
+"one-sided headache, sensitivity to sound, nausea, sensitivity to light and throbbing headache",Migraine
+"sensitivity to sound, throbbing headache, sensitivity to light, nausea",Migraine
+nausea and sensitivity to sound,Migraine
+"sensitivity to light, throbbing headache, sensitivity to sound, nausea",Migraine
+"severe throbbing one-sided headache with nausea and light sensitivity, vomiting",Migraine
+"sensitivity to light, throbbing headache",Migraine
+"vomiting, sensitivity to sound, blurred vision, sensitivity to light and nausea",Migraine
+"sensitivity to light, nausea, throbbing headache, one-sided headache, sensitivity to sound",Migraine
+"nausea, vomiting, sensitivity to light, sensitivity to sound and blurred vision",Migraine
+"migraine pain with dizziness, nausea, and bright light bothers eyes, vomiting",Migraine
+"throbbing headache, nausea and sensitivity to light",Migraine
+"one-sided headache, sensitivity to sound, throbbing headache, nausea, sensitivity to light, blurred vision",Migraine
+"sensitivity to sound, blurred vision, dizziness and sensitivity to light",Migraine
+"throbbing headache, sensitivity to sound",Migraine
+"pounding headache, blurred vision, and sensitivity to sound, one-sided headache",Migraine
+"throbbing headache, sensitivity to light, nausea, sensitivity to sound",Migraine
+"throbbing headache, sensitivity to sound, nausea and sensitivity to light",Migraine
+"sensitivity to sound, throbbing headache, nausea, sensitivity to light",Migraine
+"sensitivity to sound, one-sided headache, blurred vision and nausea",Migraine
+"upset stomach, frequent diarrhea, and loss of appetite, loss of appetite",Gastroenteritis
+"abdominal cramps, nausea, diarrhea, vomiting and low-grade fever",Gastroenteritis
+"loss of appetite, nausea, low-grade fever, vomiting, diarrhea, abdominal cramps",Gastroenteritis
+"vomiting, diarrhea, nausea, loss of appetite and low-grade fever",Gastroenteritis
+"abdominal cramps, loss of appetite, nausea, vomiting, low-grade fever",Gastroenteritis
+"stomach cramps with diarrhea, nausea, and vomiting, fatigue",Gastroenteritis
+"abdominal cramps, vomiting, nausea, diarrhea",Gastroenteritis
+"nausea, abdominal cramps, diarrhea and vomiting",Gastroenteritis
+"dehydration, diarrhea, low-grade fever, abdominal cramps",Gastroenteritis
+"low-grade fever, abdominal cramps, fatigue and diarrhea",Gastroenteritis
+"abdominal pain, vomiting, and feeling dehydrated, loss of appetite",Gastroenteritis
+"nausea, diarrhea, fatigue, abdominal cramps and vomiting",Gastroenteritis
+"fatigue, nausea, abdominal cramps, loss of appetite",Gastroenteritis
+"loss of appetite, vomiting, dehydration, diarrhea and abdominal cramps",Gastroenteritis
+"vomiting, abdominal cramps, nausea",Gastroenteritis
+"stomach cramps with diarrhea, nausea, and vomiting, low-grade fever",Gastroenteritis
+"diarrhea, fatigue, abdominal cramps",Gastroenteritis
+"diarrhea, abdominal cramps, nausea, dehydration and fatigue",Gastroenteritis
+"abdominal cramps, diarrhea",Gastroenteritis
+nausea and diarrhea,Gastroenteritis
+"upset stomach, frequent diarrhea, and loss of appetite, fatigue",Gastroenteritis
+"fatigue, abdominal cramps, vomiting, diarrhea, low-grade fever and nausea",Gastroenteritis
+"diarrhea, abdominal cramps, vomiting",Gastroenteritis
+"diarrhea, low-grade fever, abdominal cramps, nausea and vomiting",Gastroenteritis
+"diarrhea, abdominal cramps",Gastroenteritis
+"stomach cramps with diarrhea, nausea, and vomiting, low-grade fever",Gastroenteritis
+"diarrhea, fatigue, low-grade fever, vomiting",Gastroenteritis
+"diarrhea, abdominal cramps and dehydration",Gastroenteritis
+"vomiting, fatigue, dehydration, nausea, abdominal cramps, diarrhea",Gastroenteritis
+"fatigue, nausea, diarrhea, vomiting and abdominal cramps",Gastroenteritis
+"stomach cramps with diarrhea, nausea, and vomiting, low-grade fever",Gastroenteritis
+abdominal cramps and vomiting,Gastroenteritis
+"abdominal cramps, vomiting, fatigue",Gastroenteritis
+"abdominal cramps, vomiting, diarrhea and nausea",Gastroenteritis
+"vomiting, fatigue, diarrhea, abdominal cramps, dehydration",Gastroenteritis
+"abdominal pain, vomiting, and feeling dehydrated, dehydration",Gastroenteritis
+"diarrhea, abdominal cramps, loss of appetite",Gastroenteritis
+"dehydration, abdominal cramps, vomiting and diarrhea",Gastroenteritis
+"dehydration, nausea, abdominal cramps, vomiting",Gastroenteritis
+"dehydration, vomiting, diarrhea, abdominal cramps and nausea",Gastroenteritis
+"stomach cramps with diarrhea, nausea, and vomiting, low-grade fever",Gastroenteritis
+"diarrhea, low-grade fever, loss of appetite, vomiting, abdominal cramps and nausea",Gastroenteritis
+"vomiting, fatigue, loss of appetite, abdominal cramps",Gastroenteritis
+"diarrhea, fatigue, nausea, abdominal cramps and low-grade fever",Gastroenteritis
+"abdominal cramps, diarrhea, nausea",Gastroenteritis
+"upset stomach, frequent diarrhea, and loss of appetite, dehydration",Gastroenteritis
+"dehydration, nausea, low-grade fever, vomiting, abdominal cramps",Gastroenteritis
+"vomiting, abdominal cramps, loss of appetite, diarrhea and nausea",Gastroenteritis
+"nausea, loss of appetite, abdominal cramps",Gastroenteritis
+vomiting and diarrhea,Gastroenteritis
+"upset stomach, frequent diarrhea, and loss of appetite, dehydration",Gastroenteritis
+"vomiting, loss of appetite, diarrhea and nausea",Gastroenteritis
+"low-grade fever, vomiting, abdominal cramps, diarrhea",Gastroenteritis
+abdominal cramps and nausea,Gastroenteritis
+"dehydration, vomiting, abdominal cramps, nausea, diarrhea, loss of appetite",Gastroenteritis
+"stomach cramps with diarrhea, nausea, and vomiting, low-grade fever",Gastroenteritis
+"vomiting, diarrhea, low-grade fever, loss of appetite",Gastroenteritis
+"fatigue, diarrhea, vomiting and low-grade fever",Gastroenteritis
+"abdominal cramps, vomiting, low-grade fever, dehydration",Gastroenteritis
+"nausea, vomiting, diarrhea and abdominal cramps",Gastroenteritis
+"swollen neck glands, white patches on tonsils, and throat pain, white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, swollen lymph nodes, severe sore throat and fever",Streptococcal Pharyngitis (Strep Throat)
+"headache, severe sore throat, fever, painful swallowing, sore throat, swollen lymph nodes",Streptococcal Pharyngitis (Strep Throat)
+fever and swollen lymph nodes,Streptococcal Pharyngitis (Strep Throat)
+"severe sore throat, swollen lymph nodes, painful swallowing, fever",Streptococcal Pharyngitis (Strep Throat)
+"severe sore throat, painful swallowing, and fever, headache",Streptococcal Pharyngitis (Strep Throat)
+"white patches on tonsils, swollen lymph nodes, severe sore throat, painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"fever, swollen lymph nodes, severe sore throat and painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"white patches on tonsils, sore throat, severe sore throat, painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"severe sore throat, painful swallowing, headache, fever and swollen lymph nodes",Streptococcal Pharyngitis (Strep Throat)
+"swollen neck glands, white patches on tonsils, and throat pain, loss of appetite",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, fever and swollen lymph nodes",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, fever, loss of appetite",Streptococcal Pharyngitis (Strep Throat)
+"fever, painful swallowing and severe sore throat",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, fever",Streptococcal Pharyngitis (Strep Throat)
+"swollen neck glands, white patches on tonsils, and throat pain, white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"headache, swollen lymph nodes, painful swallowing, fever, severe sore throat",Streptococcal Pharyngitis (Strep Throat)
+"white patches on tonsils, severe sore throat, fever and swollen lymph nodes",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, fever, severe sore throat and white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"swollen neck glands, white patches on tonsils, and throat pain, headache",Streptococcal Pharyngitis (Strep Throat)
+"fever, painful swallowing, severe sore throat, loss of appetite and swollen lymph nodes",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, severe sore throat, painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"severe sore throat, fever and painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, severe sore throat, white patches on tonsils, painful swallowing, loss of appetite, fever",Streptococcal Pharyngitis (Strep Throat)
+"swollen neck glands, white patches on tonsils, and throat pain, sore throat",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, severe sore throat, swollen lymph nodes, fever, headache, white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"fever, swollen lymph nodes, severe sore throat and painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"headache, painful swallowing, severe sore throat, loss of appetite",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, fever, loss of appetite, swollen lymph nodes, severe sore throat and white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"pain when swallowing with high fever and swollen lymph nodes, loss of appetite",Streptococcal Pharyngitis (Strep Throat)
+"sore throat, white patches on tonsils, swollen lymph nodes and severe sore throat",Streptococcal Pharyngitis (Strep Throat)
+"white patches on tonsils, fever, swollen lymph nodes, painful swallowing, headache, severe sore throat",Streptococcal Pharyngitis (Strep Throat)
+"severe sore throat, fever, swollen lymph nodes, headache and white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"severe sore throat, headache, fever, white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"pain when swallowing with high fever and swollen lymph nodes, white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, severe sore throat, fever, painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, headache, loss of appetite, severe sore throat, fever and swollen lymph nodes",Streptococcal Pharyngitis (Strep Throat)
+"severe sore throat, swollen lymph nodes, painful swallowing, fever",Streptococcal Pharyngitis (Strep Throat)
+"white patches on tonsils, fever, severe sore throat, painful swallowing, headache and swollen lymph nodes",Streptococcal Pharyngitis (Strep Throat)
+"pain when swallowing with high fever and swollen lymph nodes, loss of appetite",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, sore throat, fever and swollen lymph nodes",Streptococcal Pharyngitis (Strep Throat)
+"sore throat, severe sore throat, fever, white patches on tonsils",Streptococcal Pharyngitis (Strep Throat)
+"loss of appetite, severe sore throat, fever, swollen lymph nodes, white patches on tonsils and painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, fever, severe sore throat",Streptococcal Pharyngitis (Strep Throat)
+"pain when swallowing with high fever and swollen lymph nodes, sore throat",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, severe sore throat",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, headache, severe sore throat, painful swallowing, sore throat and fever",Streptococcal Pharyngitis (Strep Throat)
+"loss of appetite, swollen lymph nodes, painful swallowing, severe sore throat, fever",Streptococcal Pharyngitis (Strep Throat)
+"white patches on tonsils, swollen lymph nodes, painful swallowing and fever",Streptococcal Pharyngitis (Strep Throat)
+"pain when swallowing with high fever and swollen lymph nodes, sore throat",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, loss of appetite, swollen lymph nodes, white patches on tonsils, severe sore throat and fever",Streptococcal Pharyngitis (Strep Throat)
+"fever, painful swallowing, swollen lymph nodes, headache",Streptococcal Pharyngitis (Strep Throat)
+"fever, headache, swollen lymph nodes and painful swallowing",Streptococcal Pharyngitis (Strep Throat)
+"headache, fever, swollen lymph nodes, severe sore throat",Streptococcal Pharyngitis (Strep Throat)
+"pain when swallowing with high fever and swollen lymph nodes, headache",Streptococcal Pharyngitis (Strep Throat)
+"headache, painful swallowing, severe sore throat, fever",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, painful swallowing, severe sore throat and fever",Streptococcal Pharyngitis (Strep Throat)
+"painful swallowing, swollen lymph nodes, white patches on tonsils, sore throat, severe sore throat, fever",Streptococcal Pharyngitis (Strep Throat)
+"swollen lymph nodes, sore throat, severe sore throat, white patches on tonsils, painful swallowing and fever",Streptococcal Pharyngitis (Strep Throat)
+"coughing up mucus with chest tightness and mild shortness of breath, chest tightness",Acute Bronchitis
+"wheezing, mild fever, persistent cough, shortness of breath, chest congestion and mucus production",Acute Bronchitis
+"mucus production, persistent cough, chest congestion, cough",Acute Bronchitis
+"shortness of breath, wheezing and chest congestion",Acute Bronchitis
+"mucus production, persistent cough, wheezing, chest congestion",Acute Bronchitis
+"deep chest cough, fatigue, and wheezing sound, fatigue",Acute Bronchitis
+"persistent cough, wheezing, fatigue, chest tightness, chest congestion",Acute Bronchitis
+"fatigue, persistent cough, shortness of breath, chest congestion, mucus production and wheezing",Acute Bronchitis
+"wheezing, persistent cough, chest congestion, mucus production",Acute Bronchitis
+"wheezing, mucus production, cough, persistent cough, shortness of breath and chest congestion",Acute Bronchitis
+"deep chest cough, fatigue, and wheezing sound, mild fever",Acute Bronchitis
+"fatigue, shortness of breath, chest congestion, mucus production, persistent cough and wheezing",Acute Bronchitis
+"chest tightness, wheezing, persistent cough, chest congestion, mucus production",Acute Bronchitis
+"mucus production, wheezing, chest congestion and persistent cough",Acute Bronchitis
+"wheezing, mucus production, persistent cough",Acute Bronchitis
+"coughing up mucus with chest tightness and mild shortness of breath, chest tightness",Acute Bronchitis
+"shortness of breath, cough, wheezing, persistent cough, chest congestion",Acute Bronchitis
+"persistent cough, cough, chest tightness and mucus production",Acute Bronchitis
+"wheezing, fatigue, persistent cough, mucus production, chest tightness",Acute Bronchitis
+"mucus production, chest congestion and wheezing",Acute Bronchitis
+"persistent wet cough with chest congestion and wheezing, fatigue",Acute Bronchitis
+"chest tightness, mucus production, cough and wheezing",Acute Bronchitis
+"persistent cough, mucus production",Acute Bronchitis
+"cough, wheezing, persistent cough, chest congestion and mucus production",Acute Bronchitis
+"mucus production, fatigue, chest congestion",Acute Bronchitis
+"deep chest cough, fatigue, and wheezing sound, mild fever",Acute Bronchitis
+"wheezing, fatigue, chest congestion, mild fever",Acute Bronchitis
+"persistent cough, mild fever, chest congestion and cough",Acute Bronchitis
+"wheezing, mucus production, mild fever, chest tightness, persistent cough",Acute Bronchitis
+"mild fever, mucus production and chest congestion",Acute Bronchitis
+"deep chest cough, fatigue, and wheezing sound, chest tightness",Acute Bronchitis
+"shortness of breath, mucus production, chest tightness, wheezing and persistent cough",Acute Bronchitis
+"chest congestion, mucus production, fatigue",Acute Bronchitis
+"mild fever, persistent cough and mucus production",Acute Bronchitis
+"persistent cough, fatigue, wheezing, chest congestion, mild fever",Acute Bronchitis
+"persistent wet cough with chest congestion and wheezing, fatigue",Acute Bronchitis
+"chest congestion, mucus production, persistent cough",Acute Bronchitis
+mucus production and persistent cough,Acute Bronchitis
+"persistent cough, chest congestion, mucus production, wheezing",Acute Bronchitis
+"fatigue, mucus production and chest congestion",Acute Bronchitis
+"deep chest cough, fatigue, and wheezing sound, fatigue",Acute Bronchitis
+"mucus production, persistent cough, chest tightness and fatigue",Acute Bronchitis
+"shortness of breath, mucus production, cough, persistent cough, chest congestion, wheezing",Acute Bronchitis
+"persistent cough, wheezing and chest congestion",Acute Bronchitis
+"persistent cough, mucus production, chest congestion, wheezing",Acute Bronchitis
+"persistent wet cough with chest congestion and wheezing, chest tightness",Acute Bronchitis
+"wheezing, chest congestion, persistent cough",Acute Bronchitis
+"mucus production, chest congestion, mild fever and wheezing",Acute Bronchitis
+"mild fever, wheezing, fatigue, persistent cough",Acute Bronchitis
+"mucus production, wheezing, persistent cough, chest congestion and cough",Acute Bronchitis
+"coughing up mucus with chest tightness and mild shortness of breath, shortness of breath",Acute Bronchitis
+"persistent cough, wheezing, mucus production and chest congestion",Acute Bronchitis
+"mucus production, chest congestion, wheezing, persistent cough",Acute Bronchitis
+"chest congestion, mucus production, shortness of breath, fatigue and persistent cough",Acute Bronchitis
+"mucus production, chest congestion, mild fever",Acute Bronchitis
+"persistent wet cough with chest congestion and wheezing, mild fever",Acute Bronchitis
+"persistent cough, chest congestion, wheezing, chest tightness",Acute Bronchitis
+"fatigue, chest congestion and wheezing",Acute Bronchitis
+"shortness of breath, fatigue, wheezing, mucus production, chest congestion, persistent cough",Acute Bronchitis
+wheezing and persistent cough,Acute Bronchitis
+"burning sensation and pain during frequent urination, mild fever",Urinary Tract Infection (UTI)
+"pelvic pain, burning sensation, frequent urination, cloudy urine and painful urination",Urinary Tract Infection (UTI)
+"burning sensation, pelvic pain, frequent urination",Urinary Tract Infection (UTI)
+"painful urination, pelvic pain, burning sensation, frequent urination and lower abdominal pain",Urinary Tract Infection (UTI)
+"painful urination, burning sensation, cloudy urine, frequent urination, pelvic pain",Urinary Tract Infection (UTI)
+"painful urination with lower abdominal pain, cloudy urine",Urinary Tract Infection (UTI)
+"burning sensation, frequent urination, pelvic pain",Urinary Tract Infection (UTI)
+"frequent urination, burning sensation, pelvic pain and painful urination",Urinary Tract Infection (UTI)
+"burning sensation, urgency to urinate, lower abdominal pain, pelvic pain",Urinary Tract Infection (UTI)
+"burning sensation, frequent urination, pelvic pain and painful urination",Urinary Tract Infection (UTI)
+"pelvic discomfort, cloudy urine, and constant urge to urinate, lower abdominal pain",Urinary Tract Infection (UTI)
+"lower abdominal pain, pelvic pain, cloudy urine, frequent urination and burning sensation",Urinary Tract Infection (UTI)
+"frequent urination, pelvic pain",Urinary Tract Infection (UTI)
+"painful urination, frequent urination, burning sensation and urgency to urinate",Urinary Tract Infection (UTI)
+"pelvic pain, painful urination, frequent urination",Urinary Tract Infection (UTI)
+"burning sensation and pain during frequent urination, lower abdominal pain",Urinary Tract Infection (UTI)
+"frequent urination, pelvic pain",Urinary Tract Infection (UTI)
+"painful urination, burning sensation, frequent urination and pelvic pain",Urinary Tract Infection (UTI)
+"pelvic pain, cloudy urine, painful urination",Urinary Tract Infection (UTI)
+frequent urination and pelvic pain,Urinary Tract Infection (UTI)
+"painful urination with lower abdominal pain, cloudy urine",Urinary Tract Infection (UTI)
+"pelvic pain, lower abdominal pain, urgency to urinate, burning sensation, painful urination and frequent urination",Urinary Tract Infection (UTI)
+"painful urination, pelvic pain, mild fever",Urinary Tract Infection (UTI)
+"frequent urination, burning sensation and pelvic pain",Urinary Tract Infection (UTI)
+"burning sensation, frequent urination",Urinary Tract Infection (UTI)
+"burning sensation and pain during frequent urination, cloudy urine",Urinary Tract Infection (UTI)
+"lower abdominal pain, pelvic pain, burning sensation, mild fever, frequent urination, painful urination",Urinary Tract Infection (UTI)
+"burning sensation, frequent urination and urgency to urinate",Urinary Tract Infection (UTI)
+"burning sensation, lower abdominal pain, frequent urination, pelvic pain, mild fever",Urinary Tract Infection (UTI)
+pelvic pain and burning sensation,Urinary Tract Infection (UTI)
+"burning sensation and pain during frequent urination, lower abdominal pain",Urinary Tract Infection (UTI)
+"pelvic pain, urgency to urinate and burning sensation",Urinary Tract Infection (UTI)
+"cloudy urine, frequent urination, pelvic pain, mild fever",Urinary Tract Infection (UTI)
+burning sensation and pelvic pain,Urinary Tract Infection (UTI)
+"burning sensation, pelvic pain, painful urination, frequent urination",Urinary Tract Infection (UTI)
+"burning sensation and pain during frequent urination, mild fever",Urinary Tract Infection (UTI)
+"pelvic pain, painful urination",Urinary Tract Infection (UTI)
+"lower abdominal pain, mild fever, pelvic pain and painful urination",Urinary Tract Infection (UTI)
+"pelvic pain, frequent urination, burning sensation, painful urination",Urinary Tract Infection (UTI)
+"pelvic pain, cloudy urine and burning sensation",Urinary Tract Infection (UTI)
+"pelvic discomfort, cloudy urine, and constant urge to urinate, urgency to urinate",Urinary Tract Infection (UTI)
+"lower abdominal pain, burning sensation, pelvic pain and mild fever",Urinary Tract Infection (UTI)
+"pelvic pain, mild fever, frequent urination, lower abdominal pain",Urinary Tract Infection (UTI)
+"burning sensation, pelvic pain, frequent urination and painful urination",Urinary Tract Infection (UTI)
+"burning sensation, painful urination, cloudy urine, frequent urination, mild fever, pelvic pain",Urinary Tract Infection (UTI)
+"painful urination with lower abdominal pain, lower abdominal pain",Urinary Tract Infection (UTI)
+"painful urination, burning sensation, pelvic pain",Urinary Tract Infection (UTI)
+"painful urination, pelvic pain, burning sensation and cloudy urine",Urinary Tract Infection (UTI)
+"pelvic pain, frequent urination, lower abdominal pain",Urinary Tract Infection (UTI)
+"painful urination, mild fever and frequent urination",Urinary Tract Infection (UTI)
+"pelvic discomfort, cloudy urine, and constant urge to urinate, cloudy urine",Urinary Tract Infection (UTI)
+"pelvic pain, frequent urination, painful urination and urgency to urinate",Urinary Tract Infection (UTI)
+"pelvic pain, burning sensation, frequent urination, painful urination",Urinary Tract Infection (UTI)
+"frequent urination, urgency to urinate, burning sensation, pelvic pain and painful urination",Urinary Tract Infection (UTI)
+"painful urination, pelvic pain, burning sensation, frequent urination, mild fever",Urinary Tract Infection (UTI)
+"pelvic discomfort, cloudy urine, and constant urge to urinate, cloudy urine",Urinary Tract Infection (UTI)
+"pelvic pain, frequent urination, burning sensation",Urinary Tract Infection (UTI)
+frequent urination and burning sensation,Urinary Tract Infection (UTI)
+"painful urination, mild fever, frequent urination",Urinary Tract Infection (UTI)
+"lower abdominal pain, burning sensation, painful urination, frequent urination and pelvic pain",Urinary Tract Infection (UTI)
+"dull aching headache with tight band around forehead and neck stiffness, headache",Tension Headache
+"mild fatigue, neck stiffness, tightness around forehead and dull headache",Tension Headache
+"headache, neck stiffness, trouble concentrating, shoulder tension",Tension Headache
+"trouble concentrating, scalp tenderness, neck stiffness, shoulder tension and tightness around forehead",Tension Headache
+"shoulder tension, neck stiffness, scalp tenderness, tightness around forehead, mild fatigue, dull headache",Tension Headache
+"pressure around temples with stiff neck and fatigue, trouble concentrating",Tension Headache
+"headache, neck stiffness, scalp tenderness, tightness around forehead",Tension Headache
+"tightness around forehead, shoulder tension, trouble concentrating, dull headache and neck stiffness",Tension Headache
+"dull headache, shoulder tension, scalp tenderness, headache, tightness around forehead, neck stiffness",Tension Headache
+tightness around forehead and neck stiffness,Tension Headache
+"pressure around temples with stiff neck and fatigue, trouble concentrating",Tension Headache
+"scalp tenderness, shoulder tension and neck stiffness",Tension Headache
+"headache, dull headache, tightness around forehead, neck stiffness",Tension Headache
+neck stiffness and shoulder tension,Tension Headache
+"dull headache, neck stiffness, shoulder tension, scalp tenderness",Tension Headache
+"pressure around temples with stiff neck and fatigue, trouble concentrating",Tension Headache
+"neck stiffness, shoulder tension, dull headache, tightness around forehead, headache",Tension Headache
+dull headache and tightness around forehead,Tension Headache
+"dull headache, scalp tenderness, tightness around forehead",Tension Headache
+"shoulder tension, neck stiffness, trouble concentrating, mild fatigue and dull headache",Tension Headache
+"dull aching headache with tight band around forehead and neck stiffness, trouble concentrating",Tension Headache
+"tightness around forehead, dull headache, mild fatigue, scalp tenderness, shoulder tension and neck stiffness",Tension Headache
+"neck stiffness, tightness around forehead, scalp tenderness, trouble concentrating",Tension Headache
+"shoulder tension, neck stiffness, tightness around forehead and dull headache",Tension Headache
+"neck stiffness, scalp tenderness, trouble concentrating, shoulder tension, dull headache, tightness around forehead",Tension Headache
+"pressure around temples with stiff neck and fatigue, mild fatigue",Tension Headache
+"headache, scalp tenderness, shoulder tension, neck stiffness",Tension Headache
+"headache, shoulder tension, neck stiffness and tightness around forehead",Tension Headache
+"trouble concentrating, shoulder tension, headache, neck stiffness",Tension Headache
+"shoulder tension, trouble concentrating, dull headache, tightness around forehead and neck stiffness",Tension Headache
+"pressure around temples with stiff neck and fatigue, trouble concentrating",Tension Headache
+"neck stiffness, mild fatigue, shoulder tension, dull headache and tightness around forehead",Tension Headache
+"tightness around forehead, scalp tenderness, trouble concentrating, dull headache, shoulder tension, neck stiffness",Tension Headache
+"dull headache, trouble concentrating, tightness around forehead, neck stiffness and mild fatigue",Tension Headache
+"neck stiffness, tightness around forehead, dull headache, shoulder tension",Tension Headache
+"dull aching headache with tight band around forehead and neck stiffness, headache",Tension Headache
+"dull headache, shoulder tension, mild fatigue, tightness around forehead, scalp tenderness",Tension Headache
+"tightness around forehead, dull headache, headache, mild fatigue and shoulder tension",Tension Headache
+"shoulder tension, trouble concentrating, neck stiffness, scalp tenderness",Tension Headache
+tightness around forehead and neck stiffness,Tension Headache
+"dull aching headache with tight band around forehead and neck stiffness, headache",Tension Headache
+"dull headache, tightness around forehead, shoulder tension and neck stiffness",Tension Headache
+"tightness around forehead, neck stiffness, dull headache",Tension Headache
+"headache, neck stiffness and tightness around forehead",Tension Headache
+"dull headache, shoulder tension, trouble concentrating, neck stiffness",Tension Headache
+"pressure around temples with stiff neck and fatigue, scalp tenderness",Tension Headache
+"neck stiffness, dull headache, mild fatigue, scalp tenderness",Tension Headache
+"shoulder tension, dull headache, mild fatigue, headache and neck stiffness",Tension Headache
+"trouble concentrating, tightness around forehead, shoulder tension, dull headache",Tension Headache
+"neck stiffness, tightness around forehead, dull headache and scalp tenderness",Tension Headache
+"shoulder tension and persistent mild headache after screen time, mild fatigue",Tension Headache
+"scalp tenderness, tightness around forehead and neck stiffness",Tension Headache
+"shoulder tension, headache, dull headache, tightness around forehead, mild fatigue",Tension Headache
+"neck stiffness, shoulder tension and dull headache",Tension Headache
+"neck stiffness, dull headache",Tension Headache
+"shoulder tension and persistent mild headache after screen time, scalp tenderness",Tension Headache
+"dull headache, mild fatigue, neck stiffness, tightness around forehead",Tension Headache
+"mild fatigue, trouble concentrating, dull headache, tightness around forehead and neck stiffness",Tension Headache
+"mild fatigue, shoulder tension, neck stiffness, tightness around forehead",Tension Headache
+"shoulder tension, headache and tightness around forehead",Tension Headache
+"sinus headache, thick nasal discharge, and reduced sense of smell, reduced sense of smell",Sinusitis
+thick nasal discharge and sinus pressure,Sinusitis
+"nasal congestion, reduced sense of smell, post-nasal drip, thick nasal discharge, facial pain",Sinusitis
+"headache, nasal congestion, facial pain and sinus pressure",Sinusitis
+"nasal congestion, facial pain, toothache, headache",Sinusitis
+"sinus headache, thick nasal discharge, and reduced sense of smell, toothache",Sinusitis
+"post-nasal drip, nasal congestion, reduced sense of smell, thick nasal discharge, sinus pressure, facial pain",Sinusitis
+"fatigue, sinus pressure and nasal congestion",Sinusitis
+"sinus pressure, facial pain, nasal congestion",Sinusitis
+"headache, thick nasal discharge and facial pain",Sinusitis
+"facial pain and pressure around cheeks with blocked nose, post-nasal drip",Sinusitis
+"thick nasal discharge, sinus pressure and facial pain",Sinusitis
+"thick nasal discharge, facial pain, post-nasal drip, sinus pressure, reduced sense of smell, nasal congestion",Sinusitis
+"sinus pressure, thick nasal discharge, facial pain, toothache and nasal congestion",Sinusitis
+"facial pain, thick nasal discharge, sinus pressure, nasal congestion",Sinusitis
+"nasal congestion with post-nasal drip and upper tooth pressure, reduced sense of smell",Sinusitis
+"thick nasal discharge, sinus pressure",Sinusitis
+"headache, post-nasal drip, sinus pressure and nasal congestion",Sinusitis
+"post-nasal drip, facial pain, sinus pressure, thick nasal discharge, nasal congestion, fatigue",Sinusitis
+"facial pain, sinus pressure, nasal congestion and thick nasal discharge",Sinusitis
+"sinus headache, thick nasal discharge, and reduced sense of smell, post-nasal drip",Sinusitis
+"thick nasal discharge, sinus pressure, post-nasal drip and nasal congestion",Sinusitis
+"toothache, facial pain, thick nasal discharge, nasal congestion, sinus pressure, reduced sense of smell",Sinusitis
+"nasal congestion, toothache, facial pain, thick nasal discharge and fatigue",Sinusitis
+"headache, sinus pressure, facial pain",Sinusitis
+"facial pain and pressure around cheeks with blocked nose, toothache",Sinusitis
+"nasal congestion, fatigue, sinus pressure, thick nasal discharge, facial pain",Sinusitis
+"fatigue, thick nasal discharge, nasal congestion, sinus pressure, facial pain and toothache",Sinusitis
+"sinus pressure, fatigue, facial pain, thick nasal discharge, nasal congestion",Sinusitis
+"thick nasal discharge, sinus pressure, post-nasal drip, nasal congestion, facial pain and reduced sense of smell",Sinusitis
+"sinus headache, thick nasal discharge, and reduced sense of smell, headache",Sinusitis
+"fatigue, sinus pressure, nasal congestion and thick nasal discharge",Sinusitis
+"facial pain, toothache, sinus pressure, nasal congestion, headache",Sinusitis
+"thick nasal discharge, fatigue, reduced sense of smell and nasal congestion",Sinusitis
+"thick nasal discharge, reduced sense of smell, sinus pressure, fatigue, facial pain",Sinusitis
+"facial pain and pressure around cheeks with blocked nose, fatigue",Sinusitis
+"facial pain, nasal congestion, sinus pressure, thick nasal discharge, reduced sense of smell",Sinusitis
+"nasal congestion, facial pain and thick nasal discharge",Sinusitis
+"facial pain, sinus pressure, nasal congestion, toothache, thick nasal discharge, reduced sense of smell",Sinusitis
+"sinus pressure, nasal congestion, thick nasal discharge and facial pain",Sinusitis
+"nasal congestion with post-nasal drip and upper tooth pressure, headache",Sinusitis
+"thick nasal discharge, headache, nasal congestion, sinus pressure, fatigue and facial pain",Sinusitis
+"nasal congestion, thick nasal discharge, facial pain, sinus pressure",Sinusitis
+"nasal congestion, sinus pressure and headache",Sinusitis
+"facial pain, fatigue, nasal congestion, sinus pressure, headache, thick nasal discharge",Sinusitis
+"sinus headache, thick nasal discharge, and reduced sense of smell, post-nasal drip",Sinusitis
+"thick nasal discharge, sinus pressure, nasal congestion, facial pain",Sinusitis
+"sinus pressure, facial pain, nasal congestion and thick nasal discharge",Sinusitis
+"headache, nasal congestion, thick nasal discharge, fatigue",Sinusitis
+"reduced sense of smell, sinus pressure and facial pain",Sinusitis
+"facial pain and pressure around cheeks with blocked nose, headache",Sinusitis
+"nasal congestion, sinus pressure, headache and post-nasal drip",Sinusitis
+"facial pain, thick nasal discharge, nasal congestion",Sinusitis
+"facial pain, toothache, headache and sinus pressure",Sinusitis
+"nasal congestion, fatigue, thick nasal discharge, sinus pressure",Sinusitis
+"facial pain and pressure around cheeks with blocked nose, headache",Sinusitis
+"facial pain, thick nasal discharge, nasal congestion",Sinusitis
+"nasal congestion, fatigue, facial pain and post-nasal drip",Sinusitis
+"thick nasal discharge, facial pain, sinus pressure, nasal congestion",Sinusitis
+"nasal congestion, sinus pressure, thick nasal discharge, headache and fatigue",Sinusitis

@@ -1,7 +1,7 @@
 {
   "model_name": "logistic_regression",
   "selection_reason": "Selected LogisticRegression as the final model: all three candidates match on 5-fold CV accuracy, while LogisticRegression ties for highest CV macro F1 and produces smooth, well-separated multi-class softmax probabilities with low inference latency and a compact serialized artifact.",
-  "trained_at": "2026-12-06T13:23:07.239444+00:00",
+  "trained_at": "2026-12-06T13:24:07.860369+00:00",
   "raw_dataset_size": 600,
   "dataset_size": 553,
   "duplicates_removed": 47,

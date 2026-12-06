@@ -13,6 +13,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Tuple
 
+from backend.ml.preprocessing import clean_symptom_text
+
 DATA_DIR = Path(__file__).resolve().parent / "data"
 DATASET_CSV_PATH = DATA_DIR / "mock_symptoms_dataset.csv"
 
@@ -255,3 +257,27 @@ def load_or_create_dataset(
         seed=seed,
         save_csv=True,
     )
+
+
+def deduplicate_dataset(
+    texts: List[str],
+    labels: List[str],
+) -> Tuple[List[str], List[str]]:
+    """Clean each sample with clean_symptom_text() and drop duplicate entries.
+
+    Deduplicating on the canonical cleaned text ensures identical symptom
+    representations cannot leak across train and test splits.
+    """
+    dedup_texts: List[str] = []
+    dedup_labels: List[str] = []
+    seen = set()
+
+    for text, label in zip(texts, labels):
+        cleaned = clean_symptom_text(text)
+        if not cleaned or cleaned in seen:
+            continue
+        seen.add(cleaned)
+        dedup_texts.append(cleaned)
+        dedup_labels.append(label)
+
+    return dedup_texts, dedup_labels

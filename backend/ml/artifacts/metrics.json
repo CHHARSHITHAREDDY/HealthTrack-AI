@@ -1,7 +1,11 @@
 {
   "model_name": "logistic_regression",
-  "trained_at": "2026-12-06T11:58:29.973567+00:00",
-  "dataset_size": 600,
+  "selection_reason": "Selected LogisticRegression as the final model: all three candidates match on 5-fold CV accuracy, while LogisticRegression ties for highest CV macro F1 and produces smooth, well-separated multi-class softmax probabilities with low inference latency and a compact serialized artifact.",
+  "trained_at": "2026-12-06T13:23:07.239444+00:00",
+  "raw_dataset_size": 600,
+  "dataset_size": 553,
+  "duplicates_removed": 47,
+  "train_test_overlap": 0,
   "num_conditions": 10,
   "conditions": [
     "Acute Bronchitis",
@@ -15,59 +19,191 @@
     "Tension Headache",
     "Urinary Tract Infection (UTI)"
   ],
-  "train_size": 480,
-  "test_size": 120,
+  "train_size": 442,
+  "test_size": 111,
   "cross_validation": {
     "logistic_regression": {
-      "cv_accuracy_mean": 0.9958,
-      "cv_accuracy_std": 0.0051
+      "cv_accuracy_mean": 0.9955,
+      "cv_accuracy_std": 0.0055,
+      "cv_macro_f1_mean": 0.9955,
+      "cv_macro_f1_std": 0.0055
     },
     "multinomial_nb": {
-      "cv_accuracy_mean": 0.9938,
-      "cv_accuracy_std": 0.0083
+      "cv_accuracy_mean": 0.9955,
+      "cv_accuracy_std": 0.0055,
+      "cv_macro_f1_mean": 0.9955,
+      "cv_macro_f1_std": 0.0055
+    },
+    "random_forest": {
+      "cv_accuracy_mean": 0.9955,
+      "cv_accuracy_std": 0.0055,
+      "cv_macro_f1_mean": 0.9954,
+      "cv_macro_f1_std": 0.0056
     }
   },
   "test_metrics": {
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
+    "accuracy": 0.991,
+    "macro_f1": 0.9909,
     "top_3_accuracy": 1.0
   },
+  "confusion_matrix": [
+    [
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11
+    ]
+  ],
   "per_class_report": {
     "Acute Bronchitis": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
-      "support": 12.0
+      "support": 11.0
     },
     "Common Cold": {
-      "precision": 1.0,
+      "precision": 0.9166666666666666,
       "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 12.0
+      "f1-score": 0.9565217391304348,
+      "support": 11.0
     },
     "Gastroenteritis": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
-      "support": 12.0
+      "support": 11.0
     },
     "Influenza (Flu)": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
-      "support": 12.0
+      "support": 11.0
     },
     "Migraine": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
-      "support": 12.0
+      "support": 11.0
     },
     "Seasonal Allergies (Allergic Rhinitis)": {
       "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 12.0
+      "recall": 0.9090909090909091,
+      "f1-score": 0.9523809523809523,
+      "support": 11.0
     },
     "Sinusitis": {
       "precision": 1.0,
@@ -79,32 +215,32 @@
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
-      "support": 12.0
+      "support": 11.0
     },
     "Tension Headache": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
-      "support": 12.0
+      "support": 11.0
     },
     "Urinary Tract Infection (UTI)": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
-      "support": 12.0
+      "support": 11.0
     },
-    "accuracy": 1.0,
+    "accuracy": 0.990990990990991,
     "macro avg": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 120.0
+      "precision": 0.9916666666666666,
+      "recall": 0.990909090909091,
+      "f1-score": 0.9908902691511386,
+      "support": 111.0
     },
     "weighted avg": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 120.0
+      "precision": 0.9917417417417417,
+      "recall": 0.990990990990991,
+      "f1-score": 0.9909723387984258,
+      "support": 111.0
     }
   }
 }

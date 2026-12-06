@@ -135,14 +135,18 @@ def create_app(predictor: SymptomPredictor | None = None) -> FastAPI:
         if assets_dir.exists():
             app.mount("/assets", StaticFiles(directory=assets_dir), name="assets")
 
+        dist_root = FRONTEND_DIST_DIR.resolve()
+
         @app.get("/{full_path:path}")
         def serve_spa(full_path: str) -> FileResponse:
             if full_path.startswith("api/"):
                 raise HTTPException(status_code=404, detail="Endpoint not found")
-            candidate = FRONTEND_DIST_DIR / full_path
-            if full_path and candidate.exists() and candidate.is_file():
+            candidate = (dist_root / full_path).resolve()
+            if not candidate.is_relative_to(dist_root):
+                raise HTTPException(status_code=404, detail="Not found")
+            if full_path and candidate.is_file():
                 return FileResponse(candidate)
-            return FileResponse(FRONTEND_DIST_DIR / "index.html")
+            return FileResponse(dist_root / "index.html")
 
     return app
 

@@ -86,3 +86,20 @@ def test_internal_model_failure_returns_graceful_error():
         res = client.post("/api/predict", json={"symptoms": ["fever"]})
         assert res.status_code == 422
         assert res.json()["detail"] == PREDICTION_UNAVAILABLE_ERROR
+
+
+def test_serve_spa_blocks_path_traversal():
+    with TestClient(create_app()) as client:
+        for path in [
+            "/../pyproject.toml",
+            "/../../pyproject.toml",
+            "/%2e%2e/%2e%2e/pyproject.toml",
+            "/..%2F..%2Fbackend%2Frequirements.txt",
+        ]:
+            res = client.get(path)
+            assert res.status_code in (200, 404)
+            assert "pythonpath" not in res.text
+            assert "fastapi>=" not in res.text
+
+        encoded_res = client.get("/%2e%2e/%2e%2e/pyproject.toml")
+        assert encoded_res.status_code == 404

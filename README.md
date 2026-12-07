@@ -82,7 +82,7 @@ cd frontend && npm run dev
 - **Held-Out Test Results (`111` samples):**
   - **Clean Test:** `99.10%` accuracy · `0.9909` macro F1 · `100.00%` Top-3 accuracy
   - **Noisy Stress Test** (1 random symptom dropped + 1 unrelated added): `87.39%` accuracy · `0.8745` macro F1 · `98.20%` Top-3 accuracy
-- **Walkthrough Notebook:** See [notebooks/model_training.ipynb](notebooks/model_training.ipynb) and [docs/CODE_WALKTHROUGH.md](docs/CODE_WALKTHROUGH.md). Retrain anytime with `python -m backend.ml.train`.
+- **Training Notebook:** See [notebooks/model_training.ipynb](notebooks/model_training.ipynb). Retrain anytime with `python -m backend.ml.train`.
 
 ---
 
